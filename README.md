@@ -7,7 +7,9 @@
 > with a controller reachable over Modbus TCP. Reads temperatures, heat meter, states and faults
 > and lets you set the hot water and room setpoints and the heating curve. Uses Home Assistant's
 > shared Modbus connection (HA 2026.10+). Install via HACS as a custom repository
-> `https://github.com/cobratec/ha-neore`. The UI is translated to English and Czech;
+> `https://github.com/cobratec/ha-neore`. The repository also contains the **NeoRé Web** add-on
+> (folder `neore_web/`), which shows the controller's own web interface in Home Assistant without
+> browser XSLT. The UI is translated to English and Czech;
 > the documentation below is in Czech.
 
 Neoficiální integrace pro tepelná čerpadla **NeoRé** s regulací přístupnou přes **Modbus TCP**.
@@ -212,6 +214,23 @@ a při nesouhlasu vrátí chybu.
       custom_components.neore: debug
       modbus_connection: debug
   ```
+
+## Doplněk NeoRé Web (webové rozhraní regulace)
+
+Chrome a Edge od konce roku 2026 nepodporují XSLT, takže se webové stránky regulace
+(`PAGExx.XML` se šablonou XSL) přestaly zobrazovat. Ve složce [`neore_web/`](neore_web/) je doplněk
+pro Home Assistant OS, který stránky převádí na HTML na serveru a zobrazí původní rozhraní regulace
+v postranním panelu HA – včetně živých hodnot, změn nastavení, grafů a servisního menu.
+
+Instalace:
+
+1. Nastavení → Doplňky (v novějších verzích HA **Aplikace**) → obchod → ⋮ → **Repozitáře** → přidejte
+   `https://github.com/cobratec/ha-neore`.
+2. Nainstalujte **NeoRé Web**, v záložce **Konfigurace** vyplňte adresu regulace, uživatele a heslo
+   pro webové přihlášení.
+3. Spusťte doplněk a zapněte **Zobrazit v postranním panelu**.
+
+Podrobnosti jsou v [neore_web/DOCS.md](neore_web/DOCS.md).
 
 ## Technické detaily
 

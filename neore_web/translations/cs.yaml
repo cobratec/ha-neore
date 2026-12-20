@@ -1,0 +1,15 @@
+configuration:
+  host:
+    name: Adresa regulace
+    description: IP adresa (případně host:port) webového serveru regulace NeoRé.
+  user:
+    name: Uživatelské jméno
+    description: Uživatel pro webové přihlášení do regulace.
+  password:
+    name: Heslo
+    description: Heslo pro webové přihlášení do regulace. Zůstává v Home Assistantu, doplněk se přihlašuje za vás.
+  start_page:
+    name: Úvodní stránka
+    description: Stránka otevřená z postranního panelu. PAGE58.XML je hlavní stránka v češtině, PAGE137.XML v angličtině, INDEX.XML výběr jazyka.
+  log_level:
+    name: Úroveň logování

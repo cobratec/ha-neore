@@ -1,0 +1,15 @@
+configuration:
+  host:
+    name: Controller address
+    description: IP address (or host:port) of the NeoRé controller's web server.
+  user:
+    name: User name
+    description: User for the controller's web login.
+  password:
+    name: Password
+    description: Password for the controller's web login. It stays in Home Assistant; the proxy logs in for you.
+  start_page:
+    name: Start page
+    description: Page opened from the side panel. PAGE58.XML is the Czech main page, PAGE137.XML the English one, INDEX.XML the language selection.
+  log_level:
+    name: Log level
