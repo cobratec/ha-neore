@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Ikona a logo na bílém podkladu, aby byly vidět i v tmavém motivu.
+
 ## 0.1.2
 
 - Ikona a logo doplňku.
