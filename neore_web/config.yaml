@@ -1,5 +1,5 @@
 name: NeoRé Web
-version: "0.1.1"
+version: "0.1.2"
 slug: neore_web
 description: Web interface of the NeoRé heat pump controller inside Home Assistant (works without browser XSLT)
 url: https://github.com/cobratec/ha-neore/tree/main/neore_web

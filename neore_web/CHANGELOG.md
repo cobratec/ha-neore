@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Ikona a logo doplňku.
+- Popis doplňku odkazuje na záložku Dokumentace (odkaz na DOCS.md v HA nefungoval).
+
 ## 0.1.1
 
 - Z postranního panelu se otevírá rovnou hlavní stránka (volba `start_page`, výchozí `PAGE58.XML`)
